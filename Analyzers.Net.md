@@ -1,13 +1,22 @@
 # Analyzers.Net
 
+Using AI to Not Use AI: Analyzers in .NET
+
 ## Talk Resources
 * [Slides](https://github.com/LearnWithLlew/Analyzers.Net/raw/main/slides/Analyzers.Net.pptx)
 * [Analyzers.Net repo](https://github.com/LearnWithLlew/Analyzers.Net)
+    * [Sample code](https://github.com/LearnWithLlew/Analyzers.Net/tree/main/src): `IsTeenager`, the greater-than demo
+* [Loops You Can Trust - Lauren Tan (@poteto)](https://x.com/poteto/status/2069824386283319343): managing a Michelin star restaurant
 * [Agentic AI Patterns - Lada Kesseler](https://github.com/lexler/Talks/blob/main/augmented_coding_patterns.md)
+    * [Offload Deterministic](https://talks.ai-coding-patterns.dev/socrates-2026/slides/#offload-deterministic/1)
+* [Tutorial: Write your first analyzer and code fix](https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/tutorials/how-to-write-csharp-analyzer-code-fix) (Microsoft Learn)
+* Jay Bazuzi's analyzers ([about Jay](jay.md))
+    * [Bazuzi.AzureFunctionAnalyzers](https://www.nuget.org/packages/Bazuzi.AzureFunctionAnalyzers/) ([rules](https://github.com/JayBazuzi/AzureFunctionAnalyzers#rules))
+    * [Bazuzi.EntityFrameworkAnalyzers](https://www.nuget.org/packages/Bazuzi.EntityFrameworkAnalyzers/) ([rules](https://github.com/JayBazuzi/EntityFrameworkAnalyzers#rules))
 * Don't use the greater than sign in programming
     * [Blog](https://llewellynfalco.blogspot.com/2016/02/dont-use-greater-than-sign-in.html)
     * [Slides](https://github.com/LearnWithLlew/lightning_talks/blob/main/slides/Do_NOT_use_the_greater_than_sign_in_programming_16x9.pptx)
-    * [Analyzer](https://github.com/LearnWithLlew/DoNotUseTheGreaterThanSign.Analyzer.Net/)
+    * [Analyzer](https://github.com/LearnWithLlew/DoNotUseTheGreaterThanSign.Analyzer.Net/) ([NuGet](https://www.nuget.org/packages/DoNotUseTheGreaterThanSign.Analyzer.Net))
 
 
 <!-- include: llewellyn.md -->
