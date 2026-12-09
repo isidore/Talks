@@ -1,7 +1,8 @@
 # Analyzers.Net
 
 ## Talk Resources
-* [Slides](https://github.com/isidore/Talks/blob/master/Slides/Analyzers.Net.pptx)
+* [Slides](https://github.com/LearnWithLlew/Analyzers.Net/raw/main/slides/Analyzers.Net.pptx)
+* [Analyzers.Net repo](https://github.com/LearnWithLlew/Analyzers.Net)
 * [Agentic AI Patterns - Lada Kesseler](https://github.com/lexler/Talks/blob/main/augmented_coding_patterns.md)
 * Don't use the greater than sign in programming
     * [Blog](https://llewellynfalco.blogspot.com/2016/02/dont-use-greater-than-sign-in.html)
