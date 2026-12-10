@@ -16,7 +16,10 @@ Using AI to Not Use AI: Analyzers in .NET
 * Don't use the greater than sign in programming
     * [Blog](https://llewellynfalco.blogspot.com/2016/02/dont-use-greater-than-sign-in.html)
     * [Slides](https://github.com/LearnWithLlew/lightning_talks/blob/main/slides/Do_NOT_use_the_greater_than_sign_in_programming_16x9.pptx)
-    * [Analyzer](https://github.com/LearnWithLlew/DoNotUseTheGreaterThanSign.Analyzer.Net/) ([NuGet](https://www.nuget.org/packages/DoNotUseTheGreaterThanSign.Analyzer.Net))
+    * [Analyzer](https://github.com/LearnWithLlew/DoNotUseTheGreaterThanSign.Analyzer.Net/) ([NuGet](https://www.nuget.org/packages/DoNotUseTheGreaterThanSign.Analyzer.Net))* Shown during the talk
+    * [AI in Legacy Code kit](https://github.com/LearnWithLlew/AiInLegacyCode/tree/main/kit): agent instructions, commit notation and process files
+    * [habit-hooks](https://github.com/habit-hooks/habit-hooks): automated quality checks that nudge AI coding agents toward better habits
+    * [RiktigRefactor](https://github.com/RiktigRefactor): safe refactoring, built for AI agents
 
 
 <!-- include: llewellyn.md -->
